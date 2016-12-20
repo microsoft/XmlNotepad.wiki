@@ -1,6 +1,6 @@
 XML Notepad provides a simple intuitive User Interface for browsing and editing XML documents. The [downloadable installer](http://www.lovettsoftware.com/downloads/xmlnotepad/readme.htm)for the latest version is available.  See [standalone installer](http://www.lovettsoftware.com/downloads/xmlnotepad/xmlnotepadsetup.zip) if you cannot use the convenient ClickOnce network installer. Just download the zip file, copy it to the machine you want to install it on, unzip the file on that machine and run xmlnotepadsetup.msi.
 
-![](https://github.com/Microsoft/XmlNotepad/blob/master/images/help.png)
+![](help.png)
 
 See [XML Notepad Design ](http://msdn2.microsoft.com/en-us/library/aa905339.aspx) for information about how this application is built.
 
